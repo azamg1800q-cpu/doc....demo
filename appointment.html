@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Aura Dermatology Clinic</title>
+    <meta name="description" content="Schedule your appointment at Aura Dermatology Clinic easily online. Choose your treatment type and preferred date.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Aura</span> Clinic
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html" class="active">Book Appointment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header reveal">
+        <div class="container">
+            <h1>Book Your Visit</h1>
+            <p>Take the first step towards healthier, radiant skin. Fill out the form below to schedule your consultation.</p>
+        </div>
+    </header>
+
+    <!-- Form Section -->
+    <section class="section">
+        <div class="container">
+            <div class="appointment-wrapper reveal">
+                <!-- Appointment Info Side -->
+                <div class="appointment-info">
+                    <h3>We're Here For You</h3>
+                    <p>Our dedicated team is ready to provide you with the exceptional care your skin deserves.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <span style="color: rgba(255,255,255,0.8);">Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 3:00 PM</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Emergency Contact</h4>
+                            <span style="color: rgba(255,255,255,0.8);">(555) 123-4567</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="appointment-form-container">
+                    <h2 style="font-size: 28px; margin-bottom: 30px;">Request an Appointment</h2>
+                    <form action="#" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" class="form-control" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" class="form-control" required placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-control" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="treatment">Select Treatment *</label>
+                            <select id="treatment" class="form-control" required>
+                                <option value="" disabled selected>Please select an option...</option>
+                                <option value="consultation">General Consultation</option>
+                                <option value="acne">Acne Treatment</option>
+                                <option value="laser">Laser Therapy</option>
+                                <option value="anti-aging">Anti-Aging Solutions</option>
+                                <option value="whitening">Skin Brightening</option>
+                                <option value="hair">Hair Loss Solutions</option>
+                                <option value="peel">Chemical Peels</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Notes (Optional)</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Tell us about any specific skin concerns..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4 class="footer-title" style="margin-bottom: 12px; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700;">DermaCare Clinic</h4>
+                    <p style="margin-bottom: 8px;"><i class="fas fa-map-marker-alt" style="margin-right: 8px; color: var(--primary);"></i> 123 Main Boulevard, DHA Phase 5, Lahore, Pakistan</p>
+                    <p style="margin-bottom: 8px;"><i class="fas fa-phone" style="margin-right: 8px; color: var(--primary);"></i> +92 300 0000000</p>
+                    <p style="margin-bottom: 16px;"><i class="fas fa-envelope" style="margin-right: 8px; color: var(--primary);"></i> info@dermacareclinic.com</p>
+                    <p style="font-size: 14px; opacity: 0.8;">Open Mon–Sat: 10:00 AM – 7:00 PM</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="appointment.html">Book Appointment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Acne Treatment</a></li>
+                        <li><a href="services.html">Laser Therapy</a></li>
+                        <li><a href="services.html">Anti-Aging</a></li>
+                        <li><a href="services.html">Skin Whitening</a></li>
+                        <li><a href="services.html">Hair Loss</a></li>
+                        <li><a href="services.html">Chemical Peels</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-links" style="flex-direction: column; gap: 12px;">
+                        <a href="#" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-facebook-f" style="width: 24px; text-align: center;"></i> Facebook</a>
+                        <a href="#" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-instagram" style="width: 24px; text-align: center;"></i> Instagram</a>
+                        <a href="https://wa.me/923000000000" target="_blank" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-whatsapp" style="width: 24px; text-align: center;"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DermaCare Clinic. All Rights Reserved. | Lahore, Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

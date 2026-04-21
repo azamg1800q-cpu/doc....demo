@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Aura Dermatology Clinic</title>
+    <meta name="description" content="Get in touch with Aura Dermatology Clinic. Find our clinic address, contact info, and operation hours.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Aura</span> Clinic
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header reveal">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have questions? We're here to help. Reach out to our professional staff.</p>
+        </div>
+    </header>
+
+    <!-- Contact Info Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid reveal">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Clinic Location</h3>
+                    <p>123 Wellness Avenue<br>New York, NY 10001</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Contact Numbers</h3>
+                    <p>Main: (555) 123-4567<br>Support: (555) 987-6543</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Opening Hours</h3>
+                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 3:00 PM</p>
+                </div>
+            </div>
+
+            <!-- Map and Generic Form Container -->
+            <div class="reveal" style="display: flex; gap: 40px; flex-wrap: wrap;">
+                
+                <!-- Feedback/Contact Form -->
+                <div style="flex: 1; min-width: 300px; padding: 40px; background: white; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+                    <h2 style="font-size: 28px; margin-bottom: 24px;">Send us a Message</h2>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Google Maps Placeholder -->
+                <div style="flex: 1; min-width: 300px;">
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Clinic Map Location Placeholder" style="opacity: 0.8;">
+                            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 16px 24px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); text-align: center;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--primary); font-size: 32px; margin-bottom: 8px;"></i>
+                                <h3 style="font-family: 'Inter', sans-serif; font-size: 16px;">Aura Clinic</h3>
+                                <p style="font-size: 14px; margin-top: 4px;">123 Wellness Ave, NY</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4 class="footer-title" style="margin-bottom: 12px; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700;">DermaCare Clinic</h4>
+                    <p style="margin-bottom: 8px;"><i class="fas fa-map-marker-alt" style="margin-right: 8px; color: var(--primary);"></i> 123 Main Boulevard, DHA Phase 5, Lahore, Pakistan</p>
+                    <p style="margin-bottom: 8px;"><i class="fas fa-phone" style="margin-right: 8px; color: var(--primary);"></i> +92 300 0000000</p>
+                    <p style="margin-bottom: 16px;"><i class="fas fa-envelope" style="margin-right: 8px; color: var(--primary);"></i> info@dermacareclinic.com</p>
+                    <p style="font-size: 14px; opacity: 0.8;">Open Mon–Sat: 10:00 AM – 7:00 PM</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="appointment.html">Book Appointment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Acne Treatment</a></li>
+                        <li><a href="services.html">Laser Therapy</a></li>
+                        <li><a href="services.html">Anti-Aging</a></li>
+                        <li><a href="services.html">Skin Whitening</a></li>
+                        <li><a href="services.html">Hair Loss</a></li>
+                        <li><a href="services.html">Chemical Peels</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-links" style="flex-direction: column; gap: 12px;">
+                        <a href="#" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-facebook-f" style="width: 24px; text-align: center;"></i> Facebook</a>
+                        <a href="#" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-instagram" style="width: 24px; text-align: center;"></i> Instagram</a>
+                        <a href="https://wa.me/923000000000" target="_blank" style="background: transparent; width: auto; justify-content: flex-start; border-radius: 0; color: #a0aab2; height: auto;"><i class="fab fa-whatsapp" style="width: 24px; text-align: center;"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DermaCare Clinic. All Rights Reserved. | Lahore, Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
